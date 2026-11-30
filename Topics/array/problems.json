@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-27T13:00:37.884Z",
+  "updatedAt": "2026-11-30T10:57:25.584Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1316,6 +1316,26 @@
           "path": "1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.java",
           "sha": "b1f705705cf997bd5d6b02a57d1d3d36b34fb7ec",
           "lastSyncedAt": "2026-11-23T05:17:56.850Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1357",
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "problemName": "1357-apply-discount-every-n-orders",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+      "folderPath": "1357-apply-discount-every-n-orders/",
+      "readmePath": "1357-apply-discount-every-n-orders/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1357-apply-discount-every-n-orders.java",
+          "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
+          "sha": "af55da618f50f45143e06710a43ddafbe6902467",
+          "lastSyncedAt": "2026-11-30T10:57:25.584Z"
         }
       ]
     },
