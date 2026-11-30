@@ -3,18 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 171 | 52 | 94 | 25 |
+| 173 | 52 | 96 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 72 |
+| 1 days | 16 days | 74 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-07 | 1 |
-| 2026-11-09 | 1 |
 | 2026-11-11 | 1 |
 | 2026-11-13 | 1 |
 | 2026-11-14 | 1 |
@@ -27,20 +25,22 @@
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-25 | 1 |
+| 2026-11-27 | 1 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 49% |
+| Array | 86 | 50% |
 | String | 48 | 28% |
 | Math | 27 | 16% |
 | Two Pointers | 27 | 16% |
-| Dynamic Programming | 24 | 14% |
-| Hash Table | 21 | 12% |
+| Dynamic Programming | 25 | 14% |
+| Hash Table | 22 | 13% |
 | Sorting | 21 | 12% |
 | Depth-First Search | 19 | 11% |
-| Tree | 18 | 11% |
+| Tree | 18 | 10% |
 | Backtracking | 17 | 10% |
 
 ## Topics
@@ -48,7 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 84 |
+| [Array](Topics/array/) | 86 |
 | [Backtracking](Topics/backtracking/) | 17 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
@@ -68,15 +68,15 @@
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Data Structures](Topics/data-structures/) | 0 |
 | [Depth-First Search](Topics/depth-first-search/) | 19 |
-| [Design](Topics/design/) | 2 |
+| [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 24 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Theory](Topics/graph/) | 2 |
-| [Greedy](Topics/greedy/) | 12 |
-| [Hash Table](Topics/hash-table/) | 23 |
+| [Greedy](Topics/greedy/) | 13 |
+| [Hash Table](Topics/hash-table/) | 24 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
