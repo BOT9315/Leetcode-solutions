@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 173 | 52 | 96 | 25 |
+| 174 | 52 | 97 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 74 |
+| 1 days | 16 days | 75 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-11 | 1 |
 | 2026-11-13 | 1 |
 | 2026-11-14 | 1 |
 | 2026-11-16 | 1 |
@@ -27,16 +26,17 @@
 | 2026-11-25 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-30 | 1 |
+| 2026-12-07 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 86 | 50% |
-| String | 48 | 28% |
+| Array | 86 | 49% |
+| String | 49 | 28% |
 | Math | 27 | 16% |
 | Two Pointers | 27 | 16% |
-| Dynamic Programming | 25 | 14% |
+| Dynamic Programming | 26 | 15% |
 | Hash Table | 22 | 13% |
 | Sorting | 21 | 12% |
 | Depth-First Search | 19 | 11% |
@@ -70,12 +70,12 @@
 | [Depth-First Search](Topics/depth-first-search/) | 19 |
 | [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Theory](Topics/graph/) | 2 |
-| [Greedy](Topics/greedy/) | 13 |
+| [Greedy](Topics/greedy/) | 14 |
 | [Hash Table](Topics/hash-table/) | 24 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
@@ -104,7 +104,7 @@
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 50 |
+| [String](Topics/string/) | 51 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 18 |
