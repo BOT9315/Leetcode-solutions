@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-10-31T07:24:34.531Z",
+  "updatedAt": "2026-12-09T13:15:20.653Z",
   "problems": [
     {
       "frontendId": "94",
@@ -284,6 +284,26 @@
           "path": "0129-sum-root-to-leaf-numbers/0129-sum-root-to-leaf-numbers.java",
           "sha": "7eab22d0e1a0d9de9f2fb9bfd970d6761741fa30",
           "lastSyncedAt": "2026-09-21T13:13:06.071Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "145",
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "problemName": "0145-binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+      "folderPath": "0145-binary-tree-postorder-traversal/",
+      "readmePath": "0145-binary-tree-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0145-binary-tree-postorder-traversal.java",
+          "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.java",
+          "sha": "a3a6078fb86da889725330e1988638f275bccfa0",
+          "lastSyncedAt": "2026-12-09T13:15:20.653Z"
         }
       ]
     },
