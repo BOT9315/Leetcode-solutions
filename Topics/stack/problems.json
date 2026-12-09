@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-11-20T12:50:20.849Z",
+  "updatedAt": "2026-12-09T13:15:20.653Z",
   "problems": [
     {
       "frontendId": "20",
@@ -200,6 +200,26 @@
           "path": "0143-reorder-list/0143-reorder-list.java",
           "sha": "548ef8ba6ba53a6c247ec7735446cad42c21af75",
           "lastSyncedAt": "2026-11-20T12:50:20.849Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "145",
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "problemName": "0145-binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+      "folderPath": "0145-binary-tree-postorder-traversal/",
+      "readmePath": "0145-binary-tree-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0145-binary-tree-postorder-traversal.java",
+          "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.java",
+          "sha": "a3a6078fb86da889725330e1988638f275bccfa0",
+          "lastSyncedAt": "2026-12-09T13:15:20.653Z"
         }
       ]
     },
