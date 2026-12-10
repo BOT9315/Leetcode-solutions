@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-16T13:05:50.934Z",
+  "updatedAt": "2026-12-10T04:05:01.187Z",
   "problems": [
     {
       "frontendId": "43",
@@ -144,6 +144,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.cpp",
           "sha": "fa471ac714c5dd7610f5db39216e57a380e8323e",
           "lastSyncedAt": "2026-11-16T13:05:50.934Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "2295-replace-elements-in-an-array/",
+      "readmePath": "2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2295-replace-elements-in-an-array.py",
+          "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.py",
+          "sha": "3f097f0fcf399071b5c538a85c0f5dba6ebf7177",
+          "lastSyncedAt": "2026-12-10T04:05:01.187Z"
         }
       ]
     },
