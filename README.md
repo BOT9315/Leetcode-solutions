@@ -3,18 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 175 | 53 | 97 | 25 |
+| 177 | 53 | 99 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 76 |
+| 1 days | 16 days | 78 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-14 | 1 |
-| 2026-11-16 | 1 |
 | 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
@@ -27,18 +25,20 @@
 | 2026-11-30 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-10 | 1 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 86 | 49% |
+| Array | 88 | 50% |
 | String | 49 | 28% |
-| Math | 27 | 15% |
+| Math | 28 | 16% |
 | Two Pointers | 27 | 15% |
 | Dynamic Programming | 26 | 15% |
-| Hash Table | 22 | 13% |
-| Sorting | 21 | 12% |
+| Hash Table | 23 | 13% |
+| Sorting | 22 | 12% |
 | Depth-First Search | 20 | 11% |
 | Tree | 19 | 11% |
 | Binary Tree | 18 | 10% |
@@ -48,7 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 86 |
+| [Array](Topics/array/) | 88 |
 | [Backtracking](Topics/backtracking/) | 17 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
@@ -75,15 +75,15 @@
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Theory](Topics/graph/) | 2 |
-| [Greedy](Topics/greedy/) | 14 |
-| [Hash Table](Topics/hash-table/) | 24 |
+| [Greedy](Topics/greedy/) | 15 |
+| [Hash Table](Topics/hash-table/) | 25 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 28 |
+| [Math](Topics/math/) | 29 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -100,9 +100,9 @@
 | [Recursion](Topics/recursion/) | 9 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
-| [Simulation](Topics/simulation/) | 8 |
+| [Simulation](Topics/simulation/) | 9 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
-| [Sorting](Topics/sorting/) | 21 |
+| [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 16 |
 | [String](Topics/string/) | 51 |
 | [String Matching](Topics/string-matching/) | 1 |
