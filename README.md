@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 177 | 53 | 99 | 25 |
+| 178 | 54 | 99 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 78 |
+| 1 days | 16 days | 79 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
@@ -27,12 +26,13 @@
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-12 | 1 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 88 | 50% |
+| Array | 89 | 50% |
 | String | 49 | 28% |
 | Math | 28 | 16% |
 | Two Pointers | 27 | 15% |
@@ -48,7 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 88 |
+| [Array](Topics/array/) | 89 |
 | [Backtracking](Topics/backtracking/) | 17 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
@@ -88,7 +88,7 @@
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 4 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 5 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
@@ -103,7 +103,7 @@
 | [Simulation](Topics/simulation/) | 9 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 22 |
-| [Stack](Topics/stack/) | 16 |
+| [Stack](Topics/stack/) | 17 |
 | [String](Topics/string/) | 51 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
