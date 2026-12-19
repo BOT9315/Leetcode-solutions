@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T12:45:39.968Z",
+  "updatedAt": "2026-12-19T14:00:07.284Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1456,6 +1456,26 @@
           "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.java",
           "sha": "9650fe0abf4dc2f863eecb5aadf37d9ee5ad277e",
           "lastSyncedAt": "2026-09-25T10:39:52.623Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.py",
+          "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.py",
+          "sha": "d4945f47940777b94c5f547afc16cda3b9f63bf5",
+          "lastSyncedAt": "2026-12-19T14:00:07.284Z"
         }
       ]
     },
