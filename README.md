@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 178 | 54 | 99 | 25 |
+| 179 | 55 | 99 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 79 |
+| 2 days | 16 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
@@ -27,15 +26,16 @@
 | 2026-12-10 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-18 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 89 | 50% |
-| String | 49 | 28% |
+| Array | 90 | 50% |
+| String | 50 | 28% |
 | Math | 28 | 16% |
-| Two Pointers | 27 | 15% |
+| Two Pointers | 28 | 16% |
 | Dynamic Programming | 26 | 15% |
 | Hash Table | 23 | 13% |
 | Sorting | 22 | 12% |
@@ -48,7 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 89 |
+| [Array](Topics/array/) | 90 |
 | [Backtracking](Topics/backtracking/) | 17 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
@@ -104,12 +104,12 @@
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 17 |
-| [String](Topics/string/) | 51 |
+| [String](Topics/string/) | 52 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 19 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 27 |
+| [Two Pointers](Topics/two-pointers/) | 28 |
 | [Union-Find](Topics/union-find/) | 5 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
