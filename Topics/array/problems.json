@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T14:01:44.878Z",
+  "updatedAt": "2026-12-20T11:57:07.721Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1496,6 +1496,26 @@
           "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.java",
           "sha": "0c9950088901ca17a85ab9bf6cf5251377fe941a",
           "lastSyncedAt": "2026-11-25T07:30:29.773Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "2104-sum-of-subarray-ranges/",
+      "readmePath": "2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2104-sum-of-subarray-ranges.py",
+          "path": "2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.py",
+          "sha": "0908508a4002c3dc3b30da3b607cc8c56f11a9ef",
+          "lastSyncedAt": "2026-12-20T11:57:07.721Z"
         }
       ]
     },
