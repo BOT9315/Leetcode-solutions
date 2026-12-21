@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T14:03:48.702Z",
+  "updatedAt": "2026-12-21T14:06:00.535Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1249,6 +1249,14 @@
       "folderPath": "0739-daily-temperatures/",
       "readmePath": "0739-daily-temperatures/README.md",
       "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0739-daily-temperatures.cpp",
+          "path": "0739-daily-temperatures/0739-daily-temperatures.cpp",
+          "sha": "6156e86c00602bcc9a083a1d214449a0ca708ee8",
+          "lastSyncedAt": "2026-12-21T14:06:00.535Z"
+        },
         {
           "language": "Python",
           "extension": ".py",
