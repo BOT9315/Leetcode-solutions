@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T15:27:04.882Z",
+  "updatedAt": "2026-12-22T15:28:24.355Z",
   "problems": [
     {
       "frontendId": "1",
@@ -523,7 +523,7 @@
           "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
           "path": "3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.cpp",
           "sha": "41a01222c8a49def8cd60be084b5cac454e427da",
-          "lastSyncedAt": "2026-12-22T15:27:04.882Z"
+          "lastSyncedAt": "2026-12-22T15:28:24.355Z"
         }
       ]
     }
