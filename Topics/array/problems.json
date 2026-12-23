@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T11:41:24.606Z",
+  "updatedAt": "2026-12-23T11:44:33.585Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1292,6 +1292,26 @@
           "path": "0912-sort-an-array/0912-sort-an-array.cpp",
           "sha": "9fc881a43de51715e164bd1faebe4a0ba5f6a3e3",
           "lastSyncedAt": "2026-10-31T07:26:23.282Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "941",
+      "title": "Valid Mountain Array",
+      "slug": "valid-mountain-array",
+      "problemName": "0941-valid-mountain-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-mountain-array/",
+      "folderPath": "0941-valid-mountain-array/",
+      "readmePath": "0941-valid-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0941-valid-mountain-array.java",
+          "path": "0941-valid-mountain-array/0941-valid-mountain-array.java",
+          "sha": "edcb124ee5a48fc5b34475d5cd66d22f084320c4",
+          "lastSyncedAt": "2026-12-23T11:44:33.585Z"
         }
       ]
     },
