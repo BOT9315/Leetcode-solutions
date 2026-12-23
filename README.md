@@ -9,7 +9,7 @@
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 16 days | 83 |
+| 0 days | 16 days | 83 |
 
 | Date | Problems |
 | --- | ---: |
