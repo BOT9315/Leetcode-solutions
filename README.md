@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 182 | 56 | 101 | 25 |
+| 183 | 57 | 101 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 16 days | 83 |
+| 6 days | 16 days | 84 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-27 | 1 |
@@ -27,12 +26,13 @@
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 92 | 51% |
+| Array | 93 | 51% |
 | String | 51 | 28% |
 | Math | 28 | 15% |
 | Two Pointers | 28 | 15% |
@@ -48,7 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 92 |
+| [Array](Topics/array/) | 93 |
 | [Backtracking](Topics/backtracking/) | 17 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
