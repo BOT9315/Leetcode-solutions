@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "range-minimum-maximum-query",
-    "name": "Range Minimum/Maximum Query"
+    "name": "Range Minimum/Maximum Query",
+    "tagId": "122086"
   },
-  "updatedAt": "2026-09-06T17:05:04.635Z",
+  "updatedAt": "2026-12-23T11:38:01.664Z",
   "problems": [
     {
       "frontendId": "84",
@@ -16,6 +17,14 @@
       "folderPath": "0084-largest-rectangle-in-histogram/",
       "readmePath": "0084-largest-rectangle-in-histogram/README.md",
       "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0084-largest-rectangle-in-histogram.java",
+          "path": "0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java",
+          "sha": "8f4448d13c37dccef52085b05e96b196f4eba4c0",
+          "lastSyncedAt": "2026-12-23T11:38:01.664Z"
+        },
         {
           "language": "Python3",
           "extension": ".py",
