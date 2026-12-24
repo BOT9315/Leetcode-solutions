@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 183 | 57 | 101 | 25 |
+| 184 | 57 | 102 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 16 days | 84 |
+| 7 days | 16 days | 85 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-30 | 1 |
@@ -27,6 +26,7 @@
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
@@ -34,7 +34,7 @@
 | --- | ---: | ---: |
 | Array | 93 | 51% |
 | String | 51 | 28% |
-| Math | 28 | 15% |
+| Math | 29 | 16% |
 | Two Pointers | 28 | 15% |
 | Dynamic Programming | 26 | 14% |
 | Hash Table | 24 | 13% |
@@ -59,6 +59,7 @@
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 6 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 15 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
@@ -84,7 +85,7 @@
 | [Linked List](Topics/linked-list/) | 15 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 29 |
+| [Math](Topics/math/) | 30 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
