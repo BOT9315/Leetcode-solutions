@@ -5,7 +5,7 @@
     "name": "Brainteaser",
     "tagId": "32"
   },
-  "updatedAt": "2026-12-24T13:06:36.495Z",
+  "updatedAt": "2026-12-24T13:08:07.536Z",
   "problems": [
     {
       "frontendId": "319",
@@ -23,7 +23,7 @@
           "filename": "0319-bulb-switcher.java",
           "path": "0319-bulb-switcher/0319-bulb-switcher.java",
           "sha": "43373fe3d6ec88c9ac9ed99bbd57fd6d416fcf3f",
-          "lastSyncedAt": "2026-12-24T13:06:36.495Z"
+          "lastSyncedAt": "2026-12-24T13:08:07.536Z"
         }
       ]
     }
