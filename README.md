@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 184 | 57 | 102 | 25 |
+| 185 | 58 | 102 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 7 days | 16 days | 85 |
+| 1 days | 16 days | 86 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-25 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-07 | 1 |
@@ -27,18 +26,19 @@
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 93 | 51% |
-| String | 51 | 28% |
-| Math | 29 | 16% |
+| Array | 93 | 50% |
+| String | 52 | 28% |
+| Math | 30 | 16% |
 | Two Pointers | 28 | 15% |
 | Dynamic Programming | 26 | 14% |
 | Hash Table | 24 | 13% |
-| Sorting | 23 | 13% |
+| Sorting | 23 | 12% |
 | Depth-First Search | 20 | 11% |
 | Stack | 19 | 10% |
 | Tree | 19 | 10% |
@@ -85,7 +85,7 @@
 | [Linked List](Topics/linked-list/) | 15 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 30 |
+| [Math](Topics/math/) | 31 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -102,11 +102,11 @@
 | [Recursion](Topics/recursion/) | 9 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
-| [Simulation](Topics/simulation/) | 9 |
+| [Simulation](Topics/simulation/) | 10 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 19 |
-| [String](Topics/string/) | 53 |
+| [String](Topics/string/) | 54 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 19 |
