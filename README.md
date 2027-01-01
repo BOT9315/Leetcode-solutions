@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 185 | 58 | 102 | 25 |
+| 186 | 59 | 102 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 86 |
+| 1 days | 16 days | 87 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-27 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-09 | 1 |
@@ -27,6 +26,7 @@
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-27 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
@@ -53,7 +53,7 @@
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 9 |
+| [Binary Search](Topics/binary-search/) | 10 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 4 |
 | [Binary Tree](Topics/binary-tree/) | 18 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -81,6 +81,7 @@
 | [Hash Table](Topics/hash-table/) | 26 |
 | [Heap](Topics/heap/) | 0 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 8 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
