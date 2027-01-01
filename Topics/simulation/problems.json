@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2027-01-01T14:48:25.151Z",
+  "updatedAt": "2027-01-01T14:55:23.687Z",
   "problems": [
     {
       "frontendId": "43",
@@ -144,6 +144,26 @@
           "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.java",
           "sha": "9650fe0abf4dc2f863eecb5aadf37d9ee5ad277e",
           "lastSyncedAt": "2026-09-25T10:39:52.623Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "2073-time-needed-to-buy-tickets/",
+      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2073-time-needed-to-buy-tickets.java",
+          "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
+          "sha": "1a6619cc3feb31a1e2ade7ffba025b21a0c5ce2d",
+          "lastSyncedAt": "2027-01-01T14:55:23.687Z"
         }
       ]
     },
