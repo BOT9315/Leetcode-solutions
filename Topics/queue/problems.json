@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-11-13T12:46:26.360Z",
+  "updatedAt": "2027-01-01T14:48:25.151Z",
   "problems": [
     {
       "frontendId": "232",
@@ -24,6 +24,26 @@
           "path": "0232-implement-queue-using-stacks/0232-implement-queue-using-stacks.cpp",
           "sha": "48bf6808948c64501d9db4dff9e9fb9766f46f09",
           "lastSyncedAt": "2026-09-26T06:36:58.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1700",
+      "title": "Number of Students Unable to Eat Lunch",
+      "slug": "number-of-students-unable-to-eat-lunch",
+      "problemName": "1700-number-of-students-unable-to-eat-lunch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/",
+      "folderPath": "1700-number-of-students-unable-to-eat-lunch/",
+      "readmePath": "1700-number-of-students-unable-to-eat-lunch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1700-number-of-students-unable-to-eat-lunch.java",
+          "path": "1700-number-of-students-unable-to-eat-lunch/1700-number-of-students-unable-to-eat-lunch.java",
+          "sha": "2210f5698a7678948b1209d64eb99fb460b6434e",
+          "lastSyncedAt": "2027-01-01T14:48:25.151Z"
         }
       ]
     },
