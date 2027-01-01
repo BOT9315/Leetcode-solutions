@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T03:06:22.256Z",
+  "updatedAt": "2027-01-01T03:08:29.254Z",
   "problems": [
     {
       "frontendId": "4",
@@ -183,7 +183,7 @@
           "filename": "0278-first-bad-version.cpp",
           "path": "0278-first-bad-version/0278-first-bad-version.cpp",
           "sha": "685238887198a01f12488351aa44842bdbd56c7f",
-          "lastSyncedAt": "2027-01-01T03:06:22.256Z"
+          "lastSyncedAt": "2027-01-01T03:08:29.254Z"
         }
       ]
     },
