@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-23T11:38:01.664Z",
+  "updatedAt": "2027-01-01T14:48:25.151Z",
   "problems": [
     {
       "frontendId": "20",
@@ -376,6 +376,26 @@
           "path": "1541-minimum-insertions-to-balance-a-parentheses-string/1541-minimum-insertions-to-balance-a-parentheses-string.java",
           "sha": "0d5c26cfb36018dc9e28b047932f29951b31ac91",
           "lastSyncedAt": "2026-10-09T16:49:21.879Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1700",
+      "title": "Number of Students Unable to Eat Lunch",
+      "slug": "number-of-students-unable-to-eat-lunch",
+      "problemName": "1700-number-of-students-unable-to-eat-lunch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/",
+      "folderPath": "1700-number-of-students-unable-to-eat-lunch/",
+      "readmePath": "1700-number-of-students-unable-to-eat-lunch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1700-number-of-students-unable-to-eat-lunch.java",
+          "path": "1700-number-of-students-unable-to-eat-lunch/1700-number-of-students-unable-to-eat-lunch.java",
+          "sha": "2210f5698a7678948b1209d64eb99fb460b6434e",
+          "lastSyncedAt": "2027-01-01T14:48:25.151Z"
         }
       ]
     },
