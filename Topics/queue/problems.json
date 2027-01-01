@@ -5,7 +5,7 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2027-01-01T14:48:25.151Z",
+  "updatedAt": "2027-01-01T14:55:23.687Z",
   "problems": [
     {
       "frontendId": "232",
@@ -44,6 +44,26 @@
           "path": "1700-number-of-students-unable-to-eat-lunch/1700-number-of-students-unable-to-eat-lunch.java",
           "sha": "2210f5698a7678948b1209d64eb99fb460b6434e",
           "lastSyncedAt": "2027-01-01T14:48:25.151Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "2073-time-needed-to-buy-tickets/",
+      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2073-time-needed-to-buy-tickets.java",
+          "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
+          "sha": "1a6619cc3feb31a1e2ade7ffba025b21a0c5ce2d",
+          "lastSyncedAt": "2027-01-01T14:55:23.687Z"
         }
       ]
     },
