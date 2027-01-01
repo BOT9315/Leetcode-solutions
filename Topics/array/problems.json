@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T14:48:25.151Z",
+  "updatedAt": "2027-01-01T14:55:23.687Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1572,6 +1572,26 @@
           "path": "1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.java",
           "sha": "0c9950088901ca17a85ab9bf6cf5251377fe941a",
           "lastSyncedAt": "2026-11-25T07:30:29.773Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "2073-time-needed-to-buy-tickets/",
+      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2073-time-needed-to-buy-tickets.java",
+          "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.java",
+          "sha": "1a6619cc3feb31a1e2ade7ffba025b21a0c5ce2d",
+          "lastSyncedAt": "2027-01-01T14:55:23.687Z"
         }
       ]
     },
