@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 187 | 60 | 102 | 25 |
+| 188 | 61 | 102 | 25 |
 
 ## Activity
 
@@ -26,13 +26,13 @@
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-27 | 1 |
-| 2027-01-01 | 2 |
+| 2027-01-01 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 94 | 50% |
+| Array | 95 | 51% |
 | String | 52 | 28% |
 | Math | 30 | 16% |
 | Two Pointers | 28 | 15% |
@@ -48,7 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 94 |
+| [Array](Topics/array/) | 95 |
 | [Backtracking](Topics/backtracking/) | 17 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
@@ -95,7 +95,7 @@
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
-| [Queue](Topics/queue/) | 3 |
+| [Queue](Topics/queue/) | 4 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
@@ -103,7 +103,7 @@
 | [Recursion](Topics/recursion/) | 9 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
-| [Simulation](Topics/simulation/) | 11 |
+| [Simulation](Topics/simulation/) | 12 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 20 |
