@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 186 | 59 | 102 | 25 |
+| 187 | 60 | 102 | 25 |
 
 ## Activity
 
@@ -26,13 +26,13 @@
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-27 | 1 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 93 | 50% |
+| Array | 94 | 50% |
 | String | 52 | 28% |
 | Math | 30 | 16% |
 | Two Pointers | 28 | 15% |
@@ -40,7 +40,7 @@
 | Hash Table | 24 | 13% |
 | Sorting | 23 | 12% |
 | Depth-First Search | 20 | 11% |
-| Stack | 19 | 10% |
+| Stack | 20 | 11% |
 | Tree | 19 | 10% |
 
 ## Topics
@@ -48,7 +48,7 @@
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 93 |
+| [Array](Topics/array/) | 94 |
 | [Backtracking](Topics/backtracking/) | 17 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
@@ -95,7 +95,7 @@
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
-| [Queue](Topics/queue/) | 2 |
+| [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
@@ -103,10 +103,10 @@
 | [Recursion](Topics/recursion/) | 9 |
 | [Segment Tree](Topics/segment-tree/) | 2 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
-| [Simulation](Topics/simulation/) | 10 |
+| [Simulation](Topics/simulation/) | 11 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 23 |
-| [Stack](Topics/stack/) | 19 |
+| [Stack](Topics/stack/) | 20 |
 | [String](Topics/string/) | 54 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
